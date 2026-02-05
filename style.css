@@ -1,0 +1,90 @@
+/* Variables */
+:root {
+    --main-color: #deab5f;
+    --primary-color: #312e2e;
+    --bg-color: #100e0f;
+    --white-color: #fff;
+    --black-color: #000;
+}   
+
+/* CSS Reset  */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Playfair", serif;
+    background: var(--bg-color);
+    color: var(--white-color);
+}
+
+/* Navbar */
+header {
+    height: 80px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+nav {
+    display: flex;
+    gap: 2rem;
+}
+nav ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+nav ul li a {
+    text-decoration: none;
+    color: var(--white-color);
+    font-size: 1.2rem;
+    &:hover {
+        color: var(--main-color);
+        transition: all 0.3s ease-in-out;
+    }
+}
+
+#hero {
+    height: 600px;
+    background-image: url('./Images/pexels-nao-triponez-129207.jpg');
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 1rem;
+
+}
+
+button {
+    background-color: var(--main-color);
+    padding: 10px 15px;
+    margin-top: 1rem;
+    cursor: pointer;
+    outline: none;
+    border: none;
+}
+#story {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 2rem 0;
+}
+#story .img {
+    height: 400px;
+    width: 400px;
+    background: url("./Images/pexels-chitokan-2183027-removebg-preview.png");
+    background-position: center;
+}
+#story .story-content .tile {
+    font-size: 4rem;
+}
+.line {
+    display: inline-block;
+    width: 100px;
+    height: 2px;
+    background: var(--white-color);
+}
